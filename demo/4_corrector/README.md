@@ -1,4 +1,4 @@
-# Correct The Incorrect Cliassification
+# Correct The Incorrect Classification
 
 This attempt to demonstrate an imperfect inference on keyboard keystroke identification and trying to correct it.
 
